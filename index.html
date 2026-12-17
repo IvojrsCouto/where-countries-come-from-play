@@ -21,7 +21,7 @@
       width: 100%;
       height: 100%;
       height: 100dvh;
-      background: #1d3557;
+      background: #14233a;
       overflow: hidden;
       font-family: Fredoka, system-ui, sans-serif;
       touch-action: none;
@@ -29,14 +29,46 @@
       user-select: none;
       overscroll-behavior: none;
     }
+    /* Soft blurred scene extension outside the FIT canvas (letterbox / pillarbox) */
+    #letterbox-fill {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+      background: #14233a;
+    }
+    #letterbox-fill .letterbox-layer {
+      position: absolute;
+      /* Oversized so CSS blur does not reveal hard edges */
+      inset: -48px;
+      background-position: center center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      filter: blur(32px) saturate(1.05);
+      transform: scale(1.12);
+      opacity: 0;
+      transition: opacity 0.42s ease;
+      will-change: opacity;
+    }
+    #letterbox-fill .letterbox-layer.is-active {
+      opacity: 1;
+    }
+    #letterbox-fill .letterbox-dim {
+      position: absolute;
+      inset: 0;
+      background: rgba(12, 22, 40, 0.42);
+    }
     #game-container {
       position: relative;
+      z-index: 1;
       display: flex;
       justify-content: center;
       align-items: center;
       width: 100%;
       height: 100%;
       height: 100dvh;
+      background: transparent;
       /* Safe areas for notches — canvas still FIT-scales inside */
       padding:
         env(safe-area-inset-top, 0)
@@ -49,14 +81,21 @@
       max-width: 100%;
       max-height: 100%;
       touch-action: none;
+      position: relative;
+      z-index: 1;
     }
   </style>
-  <script type="module" crossorigin src="./assets/index-Bj7F4L0j.js"></script>
+  <script type="module" crossorigin src="./assets/index-CtbRRv2Q.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/phaser-B61OQUcB.js">
   <link rel="modulepreload" crossorigin href="./assets/flags-DgF0i4a4.js">
   <link rel="stylesheet" crossorigin href="./assets/index-DVhUkklT.css">
 </head>
 <body>
+  <div id="letterbox-fill" aria-hidden="true">
+    <div class="letterbox-layer letterbox-layer-a is-active"></div>
+    <div class="letterbox-layer letterbox-layer-b"></div>
+    <div class="letterbox-dim"></div>
+  </div>
   <div id="game-container"></div>
 </body>
 </html>
