@@ -1,0 +1,48 @@
+Poki build size report
+Generated: 2026-12-19T14:07:10.922Z
+
+Total package (uncompressed files): 45.06 MB
+Estimated initial download (boot → Title): 2.51 MB
+Poki guideline: initial ≤ ~5 MB (progressive loading)
+
+Critical files:
+  1.482 MB  assets/phaser-B61OQUcB.js
+  0.204 MB  assets/intro-Bg58VZTy.mp3
+  0.176 MB  assets/index-Brji8WjB.js
+  0.073 MB  assets/title-BR8U_-oB.webp
+  0.053 MB  assets/what_burst-BWKLjGfS.webp
+  0.052 MB  assets/boom_burst-Bk700HRV.webp
+  0.044 MB  assets/wrong_flag-DrwktF9j.mp3
+  0.037 MB  assets/index-DVhUkklT.css
+  0.020 MB  assets/fredoka-latin-600-normal-CcrEjrB4.woff
+  0.020 MB  assets/fredoka-latin-500-normal-BL692wg7.woff
+  0.020 MB  assets/fredoka-latin-400-normal-DbXSrOeS.woff
+  0.020 MB  assets/fredoka-latin-700-normal-C8FeHd3X.woff
+  0.020 MB  assets/correct-dmLQ9dQU.mp3
+  0.019 MB  assets/panel-_PnqWfcs.webp
+  0.016 MB  assets/fredoka-latin-600-normal-C4zohCW5.woff2
+  0.016 MB  assets/star-dJcw_ppS.mp3
+  0.016 MB  assets/fredoka-latin-500-normal-B0JifZgm.woff2
+  0.016 MB  assets/fredoka-latin-400-normal-17JuUzdy.woff2
+  0.016 MB  assets/celebrating-BQrXEeyz.webp
+  0.016 MB  assets/fredoka-latin-700-normal-BOIZVyIN.woff2
+  0.015 MB  assets/laughing-DIWNZVS7.webp
+  0.014 MB  assets/three_quarter-jyXJlc2i.webp
+  0.014 MB  assets/shocked-CK3sVu4-.webp
+  0.014 MB  assets/front-Giw59zNu.webp
+  0.013 MB  assets/boing-DZCbbRCk.mp3
+  0.013 MB  assets/hungry-B_1e9AAk.webp
+  0.012 MB  assets/zip_whoosh-C9ZBaLH2.mp3
+  0.010 MB  assets/wrong-eOdXYIBk.mp3
+  0.008 MB  assets/tap-BTsHNI21.mp3
+  0.006 MB  assets/fredoka-hebrew-500-normal-BtShCMVp.woff
+  0.006 MB  assets/fredoka-hebrew-600-normal-BiVDObXj.woff
+  0.006 MB  assets/fredoka-hebrew-400-normal-S03uWvSu.woff
+  0.006 MB  assets/fredoka-hebrew-700-normal-DiqR04Vd.woff
+  0.005 MB  index.html
+  0.005 MB  assets/fredoka-hebrew-600-normal-CTBxhdlE.woff2
+  0.005 MB  assets/fredoka-hebrew-500-normal-DdMTjgiE.woff2
+  0.005 MB  assets/fredoka-hebrew-400-normal-CT3eDt6U.woff2
+  0.005 MB  assets/fredoka-hebrew-700-normal-DBqnFHCe.woff2
+  0.005 MB  assets/button-CKpc6xYj.webp
+  0.004 MB  assets/star-CwwNQO3j.webp
