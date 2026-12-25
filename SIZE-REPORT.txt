@@ -1,14 +1,14 @@
 Poki build size report
-Generated: 2026-12-19T14:55:57.462Z
+Generated: 2026-12-25T13:10:23.820Z
 
-Total package (uncompressed files): 45.06 MB
-Estimated initial download (boot → Title): 2.51 MB
+Total package (uncompressed files): 45.07 MB
+Estimated initial download (boot → Title): 2.52 MB
 Poki guideline: initial ≤ ~5 MB (progressive loading)
 
 Critical files:
   1.482 MB  assets/phaser-B61OQUcB.js
   0.204 MB  assets/intro-Bg58VZTy.mp3
-  0.178 MB  assets/index-BsKQkqdS.js
+  0.180 MB  assets/index-W6y1_kQB.js
   0.073 MB  assets/title-BR8U_-oB.webp
   0.053 MB  assets/what_burst-BWKLjGfS.webp
   0.052 MB  assets/boom_burst-Bk700HRV.webp
